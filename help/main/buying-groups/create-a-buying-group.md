@@ -20,7 +20,7 @@ ht-degree: 0%
 
 本教學課程適用於想要與目標帳戶建立關聯並找出購買群組角色涵蓋範圍差距的行銷人員和管理員。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509273/?captions=chi_hant&learn=on)
 
 >[!NOTE]
 >
