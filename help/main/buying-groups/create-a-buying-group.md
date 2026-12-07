@@ -41,4 +41,4 @@ ht-degree: 0%
 
 範例群組有兩個決策者，但沒有影響者或從業人員。 有三個貢獻相同的角色及每個角色預設一個成員的臨界值，其完整度分數約為33%。 新增其他決策者不會填補缺少的角色；若要確定所需的涵蓋範圍，請檢閱範本完整度設定。
 
-如需詳細資訊，請參閱使用手冊中的&#x200B;[_購買群組_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview)。
+如需詳細資訊，請參閱使用手冊中的&#x200B;[_購買群組_](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview)。

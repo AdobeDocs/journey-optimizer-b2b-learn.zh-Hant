@@ -47,4 +47,4 @@ ht-degree: 1%
 
 事件範例指定&#x200B;_Luma Secure_&#x200B;和&#x200B;_上一個階段：感知_，但不會顯示&#x200B;_新階段_&#x200B;條件約束。 不限於意識到意圖轉變。 僅新增情境所需的限制，且不要複製過期的展示日期。
 
-如需詳細資訊，請參閱使用手冊中的&#x200B;[_購買群組階段_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages)。
+如需詳細資訊，請參閱使用手冊中的&#x200B;[_購買群組階段_](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages)。
